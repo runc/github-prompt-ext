@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GitHub Prompt 快捷选择</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="header">
+        <h1 class="title">GitHub Prompt 快捷选择</h1>
+        <p class="subtitle">快速选择并应用预设 Prompt</p>
+      </header>
+
+      <section class="card">
+        <label class="row" for="enabled">
+          <span>启用 Prompt 悬浮球</span>
+          <input id="enabled" type="checkbox" />
+        </label>
+        <p class="hint">启用后在网页右侧显示可拖拽的「Prompt」悬浮球。</p>
+      </section>
+
+      <section class="footer">
+        <a class="link" href="#" id="openOptions">打开设置</a>
+      </section>
+    </main>
+
+    <script src="./popup.js"></script>
+  </body>
+</html>

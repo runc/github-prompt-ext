@@ -1,0 +1,74 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  font: 14px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.wrap {
+  max-width: 720px;
+  padding: 24px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 16px;
+}
+
+.title {
+  margin: 0;
+  font-size: 20px;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  opacity: 0.75;
+}
+
+.card {
+  border: 1px solid color-mix(in oklab, CanvasText 12%, Canvas 88%);
+  border-radius: 12px;
+  padding: 16px;
+  background: color-mix(in oklab, CanvasText 4%, Canvas 96%);
+}
+
+.field {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.label {
+  opacity: 0.9;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+button {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in oklab, CanvasText 18%, Canvas 82%);
+  background: color-mix(in oklab, CanvasText 6%, Canvas 94%);
+  cursor: pointer;
+}
+
+button:hover {
+  background: color-mix(in oklab, CanvasText 9%, Canvas 91%);
+}
+
+.status {
+  margin-left: auto;
+  opacity: 0.8;
+  min-width: 6ch;
+}
+

@@ -1,0 +1,63 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  font: 13px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    "Apple Color Emoji", "Segoe UI Emoji";
+  width: 320px;
+}
+
+.wrap {
+  padding: 12px;
+}
+
+.header {
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 14px;
+  margin: 0;
+}
+
+.subtitle {
+  margin: 2px 0 0;
+  opacity: 0.75;
+}
+
+.card {
+  border: 1px solid color-mix(in oklab, CanvasText 12%, Canvas 88%);
+  border-radius: 10px;
+  padding: 10px;
+  background: color-mix(in oklab, CanvasText 4%, Canvas 96%);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hint {
+  margin: 8px 0 0;
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.footer {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.link {
+  color: LinkText;
+  text-decoration: none;
+}
+.link:hover {
+  text-decoration: underline;
+}
+
